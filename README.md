@@ -8,7 +8,8 @@ The goal is to make volunteering easier to discover, join, and coordinate — he
 
 ## Logo
 
-![Uploading image.png…]()
+<img width="541" height="341" alt="logo" src="https://github.com/user-attachments/assets/e818b4e1-686b-4688-b6d2-32e2e112c42d" />
+
 
 
 
