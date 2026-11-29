@@ -8,9 +8,9 @@ The goal is to make volunteering easier to discover, join, and coordinate — he
 
 ## Logo
 
-<p align="center">
-  <img src="assets/kaijodisi-logo.png" alt="KaiJodisi logo" width="280" />
-</p>
+
+<img width="592" height="350" alt="image" src="https://github.com/user-attachments/assets/a4aa41ba-da58-44f3-b1ba-4d5accde4125" />
+
 
 ## Features
 
