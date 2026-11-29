@@ -8,9 +8,8 @@ The goal is to make volunteering easier to discover, join, and coordinate — he
 
 ## Logo
 
-<p align="center">
-  <img src="assets/kaijodisi-logo.png" alt="KaiJodisi logo" width="280" />
-</p>
+![Uploading WhatsApp Image 2026-11-29 at 7.26.08 PM.jpeg…]()
+
 
 ## Features
 
