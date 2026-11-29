@@ -8,7 +8,8 @@ The goal is to make volunteering easier to discover, join, and coordinate — he
 
 ## Logo
 
-![Uploading WhatsApp Image 2026-11-29 at 7.26.08 PM.jpeg…]()
+![Uploading image.png…]()
+
 
 
 ## Features
