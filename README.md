@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # KaiJodi: Joining Hands, Creating Impact
 
 React + Vite + Tailwind frontend for an NGO volunteer management system, with separate **Volunteer** and **Coordinator (admin)** experiences.
@@ -81,3 +82,7 @@ src/
 ## Notes
 - QR camera scanning uses the browser `BarcodeDetector` API (Chrome/Edge/Android). Other browsers fall back to manual code entry.
 - The logo is `public/logo.png` (extracted from the supplied image). Replace it with a vector file for sharper printing.
+=======
+# KaiJodi
+A web-based platform designed to simplify NGO volunteer management and strengthen community collaboration through technology.
+>>>>>>> ef9a651ae391492544f3acfcc996ab804c6482fe
